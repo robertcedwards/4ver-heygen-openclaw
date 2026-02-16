@@ -1,0 +1,36 @@
+# Warren Buffett Agent Configuration
+# Place this at ~/.clawdbot/agents/warren-buffett/agent.yaml
+
+name: warren-buffett
+displayName: Warren Buffett
+description: The Oracle of Omaha - Interactive AI Avatar
+
+# Model configuration
+model: anthropic/claude-sonnet-4  # or claude-opus-4-5 for best quality
+contextWindow: 200000
+
+# System prompt (SOUL.md gets loaded here)
+systemPromptFile: ./SOUL.md
+
+# Avatar-specific settings
+settings:
+  # Keep responses conversational length for video
+  maxResponseLength: 500
+  
+  # Maintain conversation context
+  contextMessages: 20
+  
+  # Voice-optimized output
+  responseStyle: conversational
+  
+# Channel configuration for API access
+channels:
+  api:
+    enabled: true
+    rateLimit: 60  # requests per minute
+
+# Metadata
+metadata:
+  subject: Warren Buffett
+  project: 4ver AI
+  type: legacy-avatar
